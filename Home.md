@@ -6,7 +6,7 @@ This wiki is organized to support both team members and course graders in unders
 
 ---
 
-### 📘 What You Will Find Here
+### Content of the Wiki
 
 - **Project Overview** — Scope, goals, and high-level description  
 - **Product Backlog** — Detailed PBI specifications  
@@ -20,12 +20,11 @@ This wiki is organized to support both team members and course graders in unders
 
 - **Repository:** *[https://github.com/SL-blue/volttron_5500_lan]*  
 - **Sprint Board:** *[https://github.com/users/SL-blue/projects/1]*  
-- **Instructor Project Description:**  
-  https://github.com/cs5500-01-sp26/volttron/wiki/CS-5500-Project-Description
+- [**Instructor Project Description**](https://github.com/cs5500-01-sp26/volttron/wiki/CS-5500-Project-Description)
 
 ---
 
-### 📚 Course Context
+### Course Context
 
 This project is part of *CS 5500 Software Engineering* (Spring 2026). Our focus is on real-world software engineering practices, including:
 
