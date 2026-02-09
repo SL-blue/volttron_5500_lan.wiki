@@ -8,10 +8,10 @@ This wiki is organized to support both team members and course graders in unders
 
 ### Content of the Wiki
 
-- **Project Overview** — Scope, goals, and high-level description  
-- **Product Backlog** — Detailed PBI specifications  
-- **Sprint & Process** — Our Scrum workflow, sprint planning, and conventions  
-- **Documentation & References** — Links and reference material  
+- [**Project Overview**](https://github.com/SL-blue/volttron_5500_lan/wiki#-project-overview) — Scope, goals, and high-level description  
+- [**Product Backlog**](https://github.com/SL-blue/volttron_5500_lan/wiki/Product-Backlog(PBIs)) — Detailed PBI specifications  
+- [**Sprint & Process**](https://github.com/SL-blue/volttron_5500_lan/wiki/Sprint-&-Process) — Our Scrum workflow, sprint planning, and conventions  
+- [**Documentation & References**](https://github.com/SL-blue/volttron_5500_lan/wiki#-references) — Links and reference material  
 - **(Stubs for Future Content)** — Architecture, Testing Strategy, Decisions & Lessons Learned
 
 ---
