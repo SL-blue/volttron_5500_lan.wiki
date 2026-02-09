@@ -18,8 +18,8 @@ This wiki is organized to support both team members and course graders in unders
 
 ### 📎 Useful Links
 
-- **Repository:** *[https://github.com/SL-blue/volttron_5500_lan]*  
-- **Sprint Board:** *[https://github.com/users/SL-blue/projects/1]*  
+- [**Repository:**](https://github.com/SL-blue/volttron_5500_lan) 
+- [**Sprint Board:**](https://github.com/users/SL-blue/projects/1) 
 - [**Instructor Project Description**](https://github.com/cs5500-01-sp26/volttron/wiki/CS-5500-Project-Description)
 
 ---
