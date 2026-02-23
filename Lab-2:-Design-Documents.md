@@ -1,8 +1,3 @@
-# Integrated version
-Context
-
-Created: 2026年2月21日 上午1:40
-
 VOLTTRON is an open-source distributed sensing and control platform that allows agents to monitor and control physical devices through a driver framework. The HomeAssistantDriver (HAD) serves as an **adapter layer** between VOLTTRON's register-based point abstraction and Home Assistant's entity/domain/service architecture, enabling VOLTTRON agents to read and write device states through Home Assistant's REST API.
 
 Home Assistant (HA) is a smart home hub that supports thousands of compatible devices. It represents physical devices as **entities** (e.g., `switch.kitchen_light`, `lock.front_door`), each belonging to a **domain** (e.g., `switch`, `lock`) and exposing standardized **services** (e.g., `switch.turn_on`, `lock.unlock`) for external control.
