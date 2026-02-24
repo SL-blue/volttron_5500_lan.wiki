@@ -166,20 +166,46 @@ self.handlers = {
 
 Each handler provides three methods:
 
-| **Method** | **Purpose** |
-| --- | --- |
-| `set_point(entity_id, entity_point, value)` | Translate a VOLTTRON write into an HA service call
-Responsibilities:
-- Validate domain-specific value constraints
-- Validate supported entity_point
-- Map value to HA service call
-- Invoke Home Assistant REST API via _call_service() |
-| `scrape(entity_id, entity_point, entity_data)` | Normalize HA entity data into a VOLTTRON point value |
-| `validate(value)` | Each handler must validate the type and range of input values before executing any operation. 
-For consistency across binary device domains (`switch`, `light`, `lock`), the following convention is used:
-`1` represents the active or enabled state (e.g., `"on"` for switch/light, `"locked"` for lock);
-`0` represents the inactive or disabled state (e.g., `"off"` for switch/light, `"unlocked"` for lock)Accordingly, `LockHandler` must only accept values `{0, 1}`. 
-Any other value must raise a validation error and must not be forwarded to Home Assistant. This ensures consistent behavior across device types and prevents unintended or unsafe operations. |
+<table>
+  <thead>
+    <tr>
+      <th><strong>Method</strong></th>
+      <th><strong>Purpose</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>set_point(entity_id, entity_point, value)</code></td>
+      <td>
+        Translate a VOLTTRON write into an HA service call.<br><br>
+        <strong>Responsibilities:</strong>
+        <ul>
+          <li>Validate domain-specific value constraints</li>
+          <li>Validate supported entity_point</li>
+          <li>Map value to HA service call</li>
+          <li>Invoke Home Assistant REST API via <code>_call_service()</code></li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><code>scrape(entity_id, entity_point, entity_data)</code></td>
+      <td>Normalize HA entity data into a VOLTTRON point value</td>
+    </tr>
+    <tr>
+      <td><code>validate(value)</code></td>
+      <td>
+        Each handler must validate the type and range of input values before executing any operation.<br><br>
+        For consistency across binary device domains (<code>switch</code>, <code>light</code>, <code>lock</code>), the following convention is used:
+        <ul>
+          <li><code>1</code> represents the active or enabled state (e.g., <code>"on"</code> for switch/light, <code>"locked"</code> for lock)</li>
+          <li><code>0</code> represents the inactive or disabled state (e.g., <code>"off"</code> for switch/light, <code>"unlocked"</code> for lock)</li>
+        </ul>
+        Accordingly, <code>LockHandler</code> must only accept values <code>{0, 1}</code>.<br><br>
+        Any other value must raise a validation error and must not be forwarded to Home Assistant. This ensures consistent behavior across device types and prevents unintended or unsafe operations.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ### **Handler Classes**
 
